@@ -1,0 +1,63 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "ovh": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "OVHcloud AI Endpoints",
+      "options": {
+        "baseURL": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+        "apiKey": "{env:OVH_AI_ENDPOINTS_ACCESS_TOKEN}"
+      },
+      "models": {
+        "Olala-v1.0-mini-7A1B": {
+          "name": "Olala mini (OVHcloud)",
+          "tool_call": true,
+          "reasoning": true,
+          "limit": {
+            "context": 32768,
+            "output": 8192
+          }
+        },
+        "gpt-oss-120b": {
+          "name": "gpt-oss-120b",
+          "tool_call": true,
+          "reasoning": true,
+          "limit": {
+            "context": 131072,
+            "output": 8192
+          }
+        }
+      }
+    }
+  },
+  "model": "ovh/Olala-v1.0-mini-7A1B",
+  "small_model": "ovh/Olala-v1.0-mini-7A1B",
+  "default_agent": "bistrot",
+  "share": "disabled",
+  "autoupdate": false,
+  "mcp": {
+    "bistrot": {
+      "type": "local",
+      "command": [
+        "python3",
+        "outils/reservations.py"
+      ],
+      "enabled": true,
+      "codemode": false
+    }
+  },
+  "permission": {
+    "edit": "ask",
+    "bash": "ask",
+    "webfetch": "deny",
+    "bistrot_reserver": "ask"
+  },
+  "agent": {
+    "build": {
+      "disable": true
+    },
+    "plan": {
+      "disable": true
+    }
+  }
+}
