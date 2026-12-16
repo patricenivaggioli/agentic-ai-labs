@@ -8,7 +8,7 @@ Hands-on labs for an *Agentic AI* course. They use OVHcloud AI Endpoints by defa
 
 ## Running a Colab lab
 
-1. In Colab, choose **File → Open notebook → GitHub** and paste this repository's URL, or upload the notebook.
+1. In Colab, choose **File → Open notebook → GitHub** and paste `patricenivaggioli/agentic-ai-labs`, or upload the notebook.
 2. Add your token in **Secrets** (key icon in the left sidebar) as `OVH_AI_ENDPOINTS_ACCESS_TOKEN`. Create it in the OVHcloud Control Panel (Public Cloud → AI Endpoints).
    Alternatives: `OPENAI_API_KEY`, `GEMINI_API_KEY` or `GITHUB_TOKEN`; or, for any OpenAI-compatible server, `LLM_BASE_URL`, `LLM_API_KEY` and `LLM_MODEL` with `PROVIDER = "custom"`.
 3. Set `PROVIDER` in the **Setup** cell if you don't use OVH, then run the notebook from the top.
@@ -18,8 +18,8 @@ Labs 05 and 12 ask for human approval with `input()`; set `LAB_AUTO_APPROVE=1` t
 ## Running the opencode lab
 
 ```bash
-git clone <this repository URL>
-cd <repository>/opencode-lab
+git clone https://github.com/patricenivaggioli/agentic-ai-labs.git
+cd agentic-ai-labs/opencode-lab
 bash verifier.sh
 opencode
 ```
