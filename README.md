@@ -4,6 +4,7 @@ Hands-on labs for an *Agentic AI* course. They use OVHcloud AI Endpoints by defa
 
 - `labs/lab01_…ipynb` to `labs/lab12_…ipynb`: 12 Google Colab notebooks (English). Running example: SunCo, an online sunglasses shop, and its customer-support email agent.
 - `labs/agentic-workflows-lab.ipynb`: a 75-minute introduction **in French** for non-developers (Le Bistrot du Coin).
+- `labs/agentic-workflows-lab-v2.ipynb`: the same lab with a choice of provider, OVHcloud or Mistral AI (secret `MISTRAL_API_KEY`), and a provider comparison.
 - `opencode-lab/`: the same Bistrot lab **in French**, run on your laptop (macOS or Linux) with [opencode](https://opencode.ai). Start with [opencode-lab/LAB.md](opencode-lab/LAB.md).
 
 ## Running a Colab lab
